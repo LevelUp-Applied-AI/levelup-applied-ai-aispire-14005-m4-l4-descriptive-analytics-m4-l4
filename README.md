@@ -1,3 +1,4 @@
+[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/ji_7k7sD)
 # Lab 4 — Descriptive Analytics: Student Performance EDA
 
 Conduct a systematic exploratory data analysis on a university student performance dataset. Assess distributions, identify correlations, run hypothesis tests, and summarize your findings in a written report.
@@ -5,10 +6,10 @@ Conduct a systematic exploratory data analysis on a university student performan
 ## Setup
 
 ```bash
-pip install -r requirements.txt
+pip install -       r requirements.txt
 ```
 
-## Dataset
+## Dataset 
 
 `data/student_performance.csv` contains ~2,000 student records with columns:
 - `student_id`, `department`, `semester`, `course_load`, `study_hours_weekly`
